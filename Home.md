@@ -1,3 +1,3 @@
 Welcome to the stoclust wiki!
 
-[Stoclust](/stoclust/stoclust.md)
+[Stoclust](/samlikesphysics/stoclust/wiki)
